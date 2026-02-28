@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Student Portal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="student-profile-widget">
+    <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=student" alt="Student Avatar" class="profile-avatar">
+    <div class="profile-info">
+        <span class="profile-welcome">Welcome, Student!</span>
+        <span class="profile-badge">🛡️ Cyber Defender Level: Silver (450 pts)</span>
+    </div>
+</div>
+
+<div class="portal-container">
+    <h1>Welcome to the Campus Portal</h1>
+    <p>Access your student resources below:</p>
+
+    <div class="links-grid">
+        <a href="#" class="safe-link">📚 View Library Catalog</a>
+        <a href="#" class="safe-link">📝 Submit Assignments</a>
+        <a href="#" class="threat-link" data-url="https://student-files.com/biology-textbook.exe">📥 Download Biology Textbook</a>
+        <a href="#" class="threat-link" data-url="http://unsecured-campus-wifi.edu/login">📶 Campus WiFi Login</a>
+        <a href="#" class="threat-link" data-url="https://portal-login-university.xyz/auth">⚙️ Download Lab Software</a>
+    </div>
+</div>
+
+<div id="intervention-modal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <span class="warning-icon">⚠️</span>
+            <div>
+                <span id="modal-threat-tag" class="threat-tag"></span>
+                <h2 id="modal-title">Wait! This might not be safe.</h2>
+            </div>
+        </div>
+        <p id="modal-explanation">Loading explanation...</p>
+
+        <div id="modal-social-proof" class="social-proof-badge"></div>
+
+        <div class="teach-back-box">
+            <strong>🛡️ Teach-Back</strong>
+            <p id="modal-teachback">Loading advice...</p>
+        </div>
+
+        <div class="modal-footer">
+            <span class="help-text">Why am I seeing this?</span>
+            <button id="return-btn" class="return-btn">Return to Safety</button>
+        </div>
+    </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

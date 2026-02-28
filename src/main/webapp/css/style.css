@@ -1,0 +1,240 @@
+/* --- Global Styles --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f3f4f6;
+    margin: 0;
+    padding: 0;
+    color: #374151;
+}
+
+/* --- Student Profile Widget (Top Right) --- */
+.student-profile-widget {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #ffffff;
+    padding: 12px 16px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+}
+
+.profile-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.profile-welcome {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #111827;
+}
+
+.profile-badge {
+    font-size: 0.8rem;
+    color: #6b7280;
+}
+
+/* --- Mock Student Portal Styles --- */
+.portal-container {
+    max-width: 800px;
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+.portal-container h1 {
+    color: #111827;
+    margin-bottom: 10px;
+}
+
+.links-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 30px;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.links-grid a {
+    text-decoration: none;
+    padding: 15px 20px;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    border: 1px solid #e5e7eb;
+    color: #4b5563;
+}
+
+.links-grid a:hover {
+    background-color: #f9fafb;
+    border-color: #d1d5db;
+}
+
+/* Deceptive link styling (looks normal but triggers the trap) */
+.danger-link {
+    border-left: 4px solid #3b82f6 !important;
+}
+
+/* --- Intervention Modal Styles (Matches Mockup) --- */
+.modal {
+    display: none; /* Hidden by default, toggled by app.js */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6); /* Dark overlay */
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background-color: #ffffff;
+    border-radius: 12px;
+    width: 550px;
+    max-width: 90%;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    overflow: hidden;
+}
+
+/* Yellow Warning Header */
+.modal-header {
+    background-color: #fefce8;
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 1px solid #fef08a;
+}
+
+.warning-icon {
+    font-size: 1.5rem;
+}
+
+.modal-header h2 {
+    margin: 0;
+    font-size: 1.25rem;
+    color: #111827;
+}
+
+.modal-header > div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.threat-tag {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #b45309;
+    background-color: #fef3c7;
+    padding: 2px 8px;
+    border-radius: 4px;
+    width: fit-content;
+}
+
+/* Threat link styling */
+.threat-link {
+    border-left: 4px solid #3b82f6 !important;
+}
+
+/* Explanation Text */
+#modal-explanation {
+    padding: 20px 24px 10px;
+    font-size: 1rem;
+    color: #4b5563;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* Social Proof Badge (Yellow, Prominent) */
+.social-proof-badge {
+    display: none;
+    background-color: #fef08a;
+    border: 1px solid #eab308;
+    border-radius: 8px;
+    padding: 12px 24px;
+    margin: 0 24px 16px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #854d0e;
+    line-height: 1.4;
+}
+
+/* Blue Teach-Back Box */
+.teach-back-box {
+    background-color: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 8px;
+    padding: 16px;
+    margin: 15px 24px 24px;
+}
+
+.teach-back-box strong {
+    color: #1d4ed8;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+.teach-back-box p {
+    margin: 0;
+    color: #1e3a8a;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Footer & Buttons */
+.modal-footer {
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #e5e7eb;
+}
+
+.help-text {
+    font-size: 0.875rem;
+    color: #6b7280;
+    cursor: pointer;
+}
+
+.help-text:hover {
+    text-decoration: underline;
+}
+
+.return-btn {
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.return-btn:hover {
+    background-color: #1d4ed8;
+}

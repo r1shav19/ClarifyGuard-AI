@@ -1,0 +1,25 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+*.jar
+*.war
+*.ear
+*.class
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Smart Tomcat
+.smarttomcat/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
